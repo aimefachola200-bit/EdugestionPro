@@ -1,5 +1,5 @@
 {
- "version": "d67b53983f72",
+ "version": "b37da492146b",
  "files": [
   "./",
   "LISEZ-MOI.pdf",
@@ -116,6 +116,7 @@
   "js/views-bilan.js",
   "js/views-calcul-mental.js",
   "js/views-calcul.js",
+  "js/views-centres.js",
   "js/views-cep.js",
   "js/views-charges.js",
   "js/views-conjugaison.js",
